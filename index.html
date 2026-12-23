@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berkeley Civic Record — a Muse connector for Berkeley public records</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 42em; margin: 3em auto; padding: 0 1em; line-height: 1.55; color: #1a1a1a; }
+  h1 { font-size: 1.7em; } h2 { font-size: 1.15em; margin-top: 1.8em; }
+  code { background: #f2f2f2; padding: 0 .3em; border-radius: 3px; }
+  footer { margin-top: 3em; font-size: .9em; color: #555; }
+  a { color: #14532d; }
+</style>
+</head>
+<body>
+<h1>Berkeley Civic Record</h1>
+<p>A connector for <a href="https://muse.ai">Muse</a> that lets anyone ask plain-language
+questions about Berkeley, California city government — and get answers from the city's own
+public records.</p>
+
+<h2>What it answers</h2>
+<ul>
+  <li>When is the next City Council meeting, and where are the agenda and video?</li>
+  <li>How did a councilmember vote on an item? How many times did they vote No?</li>
+  <li>When did the council last take up a topic?</li>
+  <li>How many 311 cases were reported on a street this year, and about what?</li>
+  <li>When was a restaurant last inspected, and did it have major violations?</li>
+  <li>Is a business in the city's license records? What do the published budget lines say?</li>
+  <li>Where do campaign finance filings live?</li>
+</ul>
+
+<h2>Where the data comes from</h2>
+<p>Only public sources published by the City of Berkeley: the council agendas site
+(berkeleyca.gov) and the city open data portal (data.cityofberkeley.info). Council votes are
+parsed from the city's annotated-agenda PDFs — the city publishes no vote database, so the
+connector builds one from the documents. Every answer carries its source link.</p>
+
+<h2>What it doesn't do</h2>
+<p>It is read-only. It has no user accounts, collects no personal data, and stores nothing
+about the people who use it. See the <a href="privacy.html">privacy policy</a> and
+<a href="terms.html">terms of use</a>.</p>
+
+<footer>
+<p>Berkeley Civic Record is an independent community project, built and operated by
+Lee Davis. It is <strong>not affiliated with or endorsed by the City of Berkeley</strong>
+or any government body. Data belongs to its publishers; verify important facts against
+the linked source documents.</p>
+</footer>
+</body>
+</html>
